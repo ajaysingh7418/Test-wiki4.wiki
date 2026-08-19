@@ -9,4 +9,4 @@ This Wiki contains technical and project documentation for Spire 2.0.
 * Getting Started
 * Architecture
 * Configuration
-* Deployment
+ 
